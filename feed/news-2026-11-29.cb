@@ -1,0 +1,46 @@
+TYPE	news
+DATE	2026-11-29
+TITLE	Stocks roar back as markets brace for a Fed hike	หุ้นฟื้นแรง ขณะตลาดเตรียมรับเฟดขึ้นดอกเบี้ย
+NOTE	Weekend edition: Friday Nov 27 closes (US half-day session); crypto as of Saturday Nov 28.
+M	S&P 500	7,297.49	+1.60%	
+M	Nasdaq	24,129.50	+2.31%	
+M	SET	1,440.29	+1.83%	
+M	USD/THB	33.92	−0.03%	Fri Nov 27, near 34
+M	Gold	$3,653	+2.45%	Spot, Fri afternoon
+M	Brent	$95.44	−1.2%	Jan contract; +3.1% on week
+M	US 10Y	4.93%	+8 bp	Approx., vs Wed close
+M	Iron ore	<CNY 660/t	− slipped	China futures Nov 27; exact change n/a
+M	Bitcoin	$59,736	−3.30%	24h, Sat 06:00 UTC
+M	Ethereum	$1,655	−4.84%	24h, Sat 06:00 UTC
+S		Wall Street posts its best week since April 2025	วอลล์สตรีททำสัปดาห์ที่ดีที่สุดนับตั้งแต่เมษายน 2025
+EN	US stocks rallied hard in Friday's shortened session after Thanksgiving. The S&P 500 rose 1.6% and the Nasdaq jumped 2.3%, led by a rebound in tech. Both indexes gained more than 5% for the week, recovering much of the AI selloff that pushed the S&P into a correction earlier in the month. Thai brokers said easing worries about leadership at Nvidia helped sentiment. Gold also bounced back above $3,650 after hitting a 14-month low midweek.
+TH	หุ้นสหรัฐฯ พุ่งแรงในการซื้อขายช่วงสั้นวันศุกร์หลังวันขอบคุณพระเจ้า S&P 500 เพิ่มขึ้น 1.6% และ Nasdaq พุ่ง 2.3% นำโดยหุ้นเทคโนโลยีที่ฟื้นตัว ทั้งสองดัชนีบวกกว่า 5% ในสัปดาห์นี้ ชดเชยการเทขายหุ้น AI ที่ทำให้ S&P เข้าสู่ภาวะปรับฐานเมื่อต้นเดือน โบรกเกอร์ไทยระบุว่าความกังวลเรื่องผู้บริหาร Nvidia ที่คลี่คลายช่วยหนุนบรรยากาศ ทองคำก็ฟื้นกลับขึ้นเหนือ 3,650 ดอลลาร์ หลังแตะจุดต่ำสุดในรอบ 14 เดือนกลางสัปดาห์
+IMP	A calmer tech market supports Thai electronics exports and the SET.	ตลาดหุ้นเทคที่สงบลงช่วยหนุนการส่งออกอิเล็กทรอนิกส์ของไทยและ SET
+S		Markets price in a December Fed hike	ตลาดคาดเฟดขึ้นดอกเบี้ยในเดือนธันวาคม
+EN	Futures markets now see a 25 basis point rate hike at the Fed meeting on December 8 and 9 as close to certain. October core PCE inflation rose 3.3% from a year earlier, the highest since 2023. The economy is still strong, with third-quarter growth revised up to 4.3%. The 10-year Treasury yield climbed back toward 4.93% on Friday. Two ECB officials also signalled more hikes in Europe. Next Friday's payrolls report is the last big test before the Fed decides.
+TH	ตลาดฟิวเจอร์สมองว่าการขึ้นดอกเบี้ย 0.25% ในการประชุมเฟดวันที่ 8-9 ธันวาคมแทบแน่นอนแล้ว เงินเฟ้อ PCE พื้นฐานเดือนตุลาคมเพิ่มขึ้น 3.3% จากปีก่อน สูงสุดตั้งแต่ปี 2023 เศรษฐกิจยังแข็งแรง โดย GDP ไตรมาสสามถูกปรับขึ้นเป็น 4.3% อัตราผลตอบแทนพันธบัตร 10 ปีกลับขึ้นไปใกล้ 4.93% ในวันศุกร์ เจ้าหน้าที่ ECB สองคนส่งสัญญาณขึ้นดอกเบี้ยเพิ่มในยุโรปเช่นกัน รายงานการจ้างงานวันศุกร์หน้าคือบททดสอบใหญ่สุดท้ายก่อนเฟดตัดสินใจ
+IMP	A wider US-Thai rate gap keeps pressure on the baht near 34, raising the cost of imported steel inputs.	ส่วนต่างดอกเบี้ยสหรัฐฯ-ไทยที่กว้างขึ้นกดดันเงินบาทแถว 34 ทำให้ต้นทุนวัตถุดิบเหล็กนำเข้าสูงขึ้น
+S		Oil stays high on Gulf attacks before OPEC+ meets	น้ำมันยังสูงจากการโจมตีในอ่าว ก่อนการประชุม OPEC+
+EN	Brent settled at $95.44 on Friday, down 1.2% on the day but up 3.1% for the week. Attacks on tankers near the Strait of Hormuz and on Saudi energy sites kept a risk premium in prices. The US naval blockade of Iranian ports continues, and talks between Washington and Tehran have stalled. Rising US inventories capped the gains. OPEC+ meets on Sunday and is expected to keep output targets unchanged into early 2027.
+TH	น้ำมันเบรนท์ปิดที่ 95.44 ดอลลาร์ในวันศุกร์ ลดลง 1.2% ในวันนั้น แต่เพิ่มขึ้น 3.1% ทั้งสัปดาห์ การโจมตีเรือบรรทุกน้ำมันใกล้ช่องแคบฮอร์มุซและโรงงานพลังงานของซาอุฯ ทำให้ราคายังมีส่วนเพิ่มด้านความเสี่ยง การปิดล้อมท่าเรืออิหร่านโดยกองทัพเรือสหรัฐฯ ยังดำเนินต่อ และการเจรจาระหว่างวอชิงตันกับเตหะรานหยุดชะงัก สต็อกน้ำมันสหรัฐฯ ที่เพิ่มขึ้นจำกัดการปรับขึ้น OPEC+ ประชุมวันอาทิตย์ และคาดว่าจะคงเป้าการผลิตไว้ถึงต้นปี 2027
+IMP	High fuel costs hit Thai freight and the trade balance, and keep the Oil Fuel Fund under strain.	ต้นทุนเชื้อเพลิงสูงกระทบค่าขนส่งและดุลการค้าของไทย และกดดันกองทุนน้ำมันต่อเนื่อง
+S		SET jumps as Thai exports keep booming	SET พุ่ง ขณะการส่งออกไทยยังร้อนแรง
+EN	The SET rose 1.83% to 1,440.29 on Friday, with turnover of 52.4 billion baht. October exports grew 27.5% from a year earlier, the 28th straight month of growth, and the Commerce Ministry lifted its full-year forecast to 19%. Domestic growth is weaker, and the Bank of Thailand still sees 2.4% GDP growth this year. It holds its policy rate at 1.00% and expects inflation to turn negative in 2027, mostly due to base effects from falling oil. The baht ended the week near 33.9 per dollar.
+TH	SET เพิ่มขึ้น 1.83% ปิดที่ 1,440.29 จุดในวันศุกร์ มูลค่าซื้อขาย 52.4 พันล้านบาท การส่งออกเดือนตุลาคมโต 27.5% จากปีก่อน เป็นการเติบโตติดต่อเดือนที่ 28 และกระทรวงพาณิชย์ปรับเป้าทั้งปีขึ้นเป็น 19% เศรษฐกิจในประเทศอ่อนแอกว่า โดย ธปท. ยังคาด GDP ปีนี้โต 2.4% ธปท. คงดอกเบี้ยนโยบายที่ 1.00% และคาดว่าเงินเฟ้อจะติดลบในปี 2027 ส่วนใหญ่จากผลของฐานสูงจากราคาน้ำมันที่ลดลง เงินบาทปิดสัปดาห์แถว 33.9 บาทต่อดอลลาร์
+IMP	Strong exports but soft domestic demand: expect low rates to stay, and watch local construction orders.	ส่งออกแข็งแต่อุปสงค์ในประเทศอ่อน ดอกเบี้ยน่าจะต่ำต่อไป และควรจับตาคำสั่งงานก่อสร้างในประเทศ
+S		Iron ore stuck near four-year lows	แร่เหล็กยังอยู่ใกล้จุดต่ำสุดในรอบสี่ปี
+EN	Iron ore futures in China slipped below 660 yuan a ton on Friday, not far above the four-year low set earlier this month. Hot metal output at Chinese mills has fallen for seven straight weeks to an eight-month low. China's October crude steel output dropped to its lowest level since March, partly due to environmental curbs in the north. At the same time, shipments from Australia and Brazil are rising into year-end. Year-end restocking by mills is the main support.
+TH	ราคาแร่เหล็กล่วงหน้าในจีนลดลงต่ำกว่า 660 หยวนต่อตันในวันศุกร์ ไม่ไกลจากจุดต่ำสุดในรอบสี่ปีที่ทำไว้ต้นเดือน ผลผลิตเหล็กถลุงของโรงงานจีนลดลงเจ็ดสัปดาห์ติดต่อกันสู่ระดับต่ำสุดในรอบแปดเดือน ผลผลิตเหล็กดิบจีนเดือนตุลาคมลดลงต่ำสุดตั้งแต่มีนาคม ส่วนหนึ่งจากมาตรการสิ่งแวดล้อมทางภาคเหนือ ขณะที่การส่งออกจากออสเตรเลียและบราซิลเพิ่มขึ้นช่วงปลายปี การเติมสต็อกปลายปีของโรงงานเป็นแรงหนุนหลัก
+IMP	Weak raw material costs and soft Chinese demand keep regional steel prices low; good for buying, tough for trading margins.	ต้นทุนวัตถุดิบที่อ่อนและอุปสงค์จีนที่ซบเซาทำให้ราคาเหล็กในภูมิภาคต่ำ ดีต่อการซื้อ แต่กดดันมาร์จิ้นการค้า
+S		Crypto: Bitcoin heads for its worst month since June as ETF outflows hit a record	คริปโต: บิตคอยน์มุ่งสู่เดือนที่แย่ที่สุดนับแต่มิถุนายน ขณะเงินไหลออกจาก ETF ทำสถิติ
+EN	Bitcoin fell about 3% to near $59,700 on Saturday, while Ether dropped almost 5% to around $1,655. Bitcoin briefly reached $62,100 with tech stocks on Friday, then fell back to $58,700, triggering about $228 million in liquidations. Spot bitcoin ETF outflows reached $5.78 billion in November, a monthly record, including $389 million on Friday. Analysts said the weekend bounce came from short covering, not fresh buying. The expected Fed hike is the main headwind for risk assets like crypto.
+TH	บิตคอยน์ลดลงราว 3% สู่แถว 59,700 ดอลลาร์ในวันเสาร์ ขณะอีเธอร์ลดลงเกือบ 5% สู่ราว 1,655 ดอลลาร์ บิตคอยน์ขึ้นไปแตะ 62,100 ดอลลาร์พร้อมหุ้นเทคในวันศุกร์ ก่อนร่วงกลับมาที่ 58,700 ดอลลาร์ ทำให้เกิดการล้างพอร์ตราว 228 ล้านดอลลาร์ เงินไหลออกจาก ETF บิตคอยน์แบบสปอตเดือนพฤศจิกายนแตะ 5.78 พันล้านดอลลาร์ ทำสถิติรายเดือน รวม 389 ล้านดอลลาร์ในวันศุกร์ นักวิเคราะห์ระบุว่าการรีบาวด์ช่วงสุดสัปดาห์มาจากการปิดสถานะขายชอร์ต ไม่ใช่แรงซื้อใหม่ การที่เฟดคาดว่าจะขึ้นดอกเบี้ยเป็นแรงกดดันหลักต่อสินทรัพย์เสี่ยงอย่างคริปโต
+W	shortened session	การซื้อขายช่วงสั้น	A trading day when the exchange closes early, usually around a holiday.	US stocks rallied hard in Friday's shortened session after Thanksgiving.
+W	correction	ภาวะปรับฐาน	A fall of 10% or more from a recent peak.	Both indexes gained more than 5% for the week, recovering much of the AI selloff that pushed the S&P into a correction earlier in the month.
+W	core PCE inflation	เงินเฟ้อ PCE พื้นฐาน	The Fed's preferred inflation gauge, excluding food and energy.	October core PCE inflation rose 3.3% from a year earlier, the highest since 2023.
+W	risk premium	ส่วนเพิ่มความเสี่ยง	The extra amount in a price that reflects fear of supply disruption or loss.	Attacks on tankers near the Strait of Hormuz and on Saudi energy sites kept a risk premium in prices.
+W	base effects	ผลของฐาน	Changes in a year-on-year rate caused by unusual levels in the comparison period.	It holds its policy rate at 1.00% and expects inflation to turn negative in 2027, mostly due to base effects from falling oil.
+W	Hot metal output	ผลผลิตเหล็กถลุง	Molten iron produced by blast furnaces, a key gauge of iron ore demand.	Hot metal output at Chinese mills has fallen for seven straight weeks to an eight-month low.
+W	short covering	การปิดสถานะขายชอร์ต	Buying back an asset to close a bet that its price would fall.	Analysts said the weekend bounce came from short covering, not fresh buying.
+Q	If the Fed hikes on December 9, how far could the baht weaken beyond 34?
+Q	Will OPEC+ holding output keep Brent above $90 into early 2027?
