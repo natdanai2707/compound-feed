@@ -1,0 +1,46 @@
+TYPE	news
+DATE	2026-11-30
+TITLE	Stocks roar back as markets lock in a Fed hike	หุ้นฟื้นแรง ขณะที่ตลาดมั่นใจเฟดขึ้นดอกเบี้ย
+NOTE	Weekend edition: US, Thai, gold, oil and bond figures are Friday Nov 27 closes (US half day); crypto as of Sunday morning US time.
+M	S&P 500	7,297.49	+1.60%	
+M	Nasdaq	24,129.50	+2.31%	
+M	SET	1,440.29	+1.83%	
+M	USD/THB	33.91	−0.4%	KBANK Fri close vs Wed
+M	Gold	$3,637	+1.94%	
+M	Brent	$95.44	−1.2%	Jan contract
+M	US 10Y	4.94%	+9 bp	vs Wed close
+M	Iron ore (Dalian)	668 yuan/t	n/a	week high, then eased
+M	Bitcoin	$58,905	−0.2%	24h
+M	Ethereum	$1,634	−0.4%	24h
+S		Wall Street posts its best week since April 2025	วอลล์สตรีททำสถิติสัปดาห์ที่ดีที่สุดนับตั้งแต่เมษายน 2025
+EN	US stocks rallied in Friday's shortened Black Friday session. The S&P 500 rose 1.6% to 7,297 and the Nasdaq jumped 2.3%, led by a 4.7% surge in chip stocks. Investors bought back tech names that had sold off hard earlier in November. For the week, the S&P 500 gained 5.6% and the Nasdaq 6.7%. Volume was thin, so the move may not prove durable.
+TH	หุ้นสหรัฐฯ พุ่งแรงในการซื้อขายช่วงสั้นวัน Black Friday ดัชนี S&P 500 เพิ่มขึ้น 1.6% สู่ 7,297 จุด และ Nasdaq พุ่ง 2.3% นำโดยหุ้นชิปที่ขึ้น 4.7% นักลงทุนกลับเข้าซื้อหุ้นเทคโนโลยีที่ถูกเทขายหนักช่วงต้นเดือนพฤศจิกายน ทั้งสัปดาห์ S&P 500 บวก 5.6% และ Nasdaq บวก 6.7% แต่ปริมาณซื้อขายเบาบาง การขึ้นครั้งนี้จึงอาจไม่ยั่งยืน
+S		Fed hike is fully priced for December 9	ตลาดคาดเฟดขึ้นดอกเบี้ย 9 ธันวาคมเต็ม 100%
+EN	Futures now show a 25 basis point Fed hike on December 9 as fully priced. October PCE inflation came in at 3.8%, with core at 3.3%, and officials have called inflation too high. The Fed entered its blackout period on Saturday, so no more guidance before the meeting. The 10-year Treasury yield climbed 9 basis points to 4.94% on Friday, close to the 5% line traders watch. Friday's November jobs report is the last big test.
+TH	ตลาดฟิวเจอร์สสะท้อนว่าเฟดจะขึ้นดอกเบี้ย 0.25% ในวันที่ 9 ธันวาคมแบบเต็ม 100% เงินเฟ้อ PCE เดือนตุลาคมอยู่ที่ 3.8% และ core อยู่ที่ 3.3% โดยเจ้าหน้าที่เฟดระบุว่าเงินเฟ้อยังสูงเกินไป เฟดเข้าสู่ช่วงงดให้ความเห็นตั้งแต่วันเสาร์ จึงไม่มีสัญญาณเพิ่มก่อนการประชุม อัตราผลตอบแทนพันธบัตร 10 ปีขึ้น 9 bp สู่ 4.94% ใกล้ระดับ 5% ที่ตลาดจับตา รายงานการจ้างงานเดือนพฤศจิกายนวันศุกร์นี้คือบททดสอบสุดท้าย
+IMP	Higher US rates keep pressure on the baht and on Thai borrowing costs.	ดอกเบี้ยสหรัฐฯ ที่สูงขึ้นยังกดดันค่าเงินบาทและต้นทุนการกู้ยืมในไทย
+S		Baht recovers from a 19-month low	เงินบาทฟื้นจากจุดอ่อนสุดในรอบ 19 เดือน
+EN	The baht weakened past 34.15 per dollar early last week, its weakest in more than 19 months, as the dollar firmed on Fed hike bets. It then recovered to close Friday near 33.91 as dollar demand cooled and gold bounced. The Bank of Thailand governor said the central bank stands ready to intervene if swings become excessive. Kasikornbank sees a 33.70 to 34.20 range this week. The SET index rose 1.8% to 1,440 on Friday.
+TH	เงินบาทอ่อนค่าเกิน 34.15 บาทต่อดอลลาร์ช่วงต้นสัปดาห์ที่แล้ว อ่อนที่สุดในรอบกว่า 19 เดือน เพราะดอลลาร์แข็งจากการคาดการณ์ว่าเฟดจะขึ้นดอกเบี้ย จากนั้นบาทฟื้นมาปิดวันศุกร์ราว 33.91 เมื่อความต้องการดอลลาร์ลดลงและราคาทองดีดกลับ ผู้ว่าการ ธปท. ระบุว่าพร้อมเข้าแทรกแซงหากค่าเงินผันผวนมากเกินไป ธนาคารกสิกรไทยคาดกรอบ 33.70 ถึง 34.20 ในสัปดาห์นี้ ดัชนี SET ปรับขึ้น 1.8% สู่ 1,440 จุดเมื่อวันศุกร์
+IMP	A baht near 34 raises the cost of imported steel and inputs; consider hedging dollar payables.	บาทที่ใกล้ 34 ทำให้เหล็กและวัตถุดิบนำเข้าแพงขึ้น ควรพิจารณาป้องกันความเสี่ยงหนี้สกุลดอลลาร์
+S		OPEC+ holds output and delays 2027 quotas	OPEC+ คงกำลังผลิตและเลื่อนตัดสินโควตาปี 2027
+EN	OPEC+ kept its production targets unchanged at Sunday's meeting. It pushed the decision on 2027 baselines to June, after a review of member capacity stalled. Brent settled at $95.44 on Friday, down 1.2% on the day but up 3.1% for the week. Attacks claimed near Saudi and Hormuz shipping kept a risk premium in prices. The IEA still warns that supply growth could create a surplus.
+TH	OPEC+ คงเป้าหมายการผลิตไว้ในการประชุมวันอาทิตย์ และเลื่อนการตัดสินฐานการผลิตปี 2027 ไปเดือนมิถุนายน หลังการทบทวนกำลังการผลิตของสมาชิกติดขัด น้ำมันเบรนต์ปิดวันศุกร์ที่ 95.44 ดอลลาร์ ลดลง 1.2% ในวันนั้นแต่บวก 3.1% ทั้งสัปดาห์ ข่าวการโจมตีใกล้ซาอุดีอาระเบียและเส้นทางเดินเรือช่องแคบฮอร์มุซยังหนุนส่วนเพิ่มความเสี่ยงในราคา ขณะที่ IEA ยังเตือนว่าอุปทานที่เพิ่มขึ้นอาจทำให้ตลาดล้นตลาด
+IMP	Oil in the mid-90s keeps diesel, freight and energy costs high for fabrication and delivery.	น้ำมันราว 95 ดอลลาร์ทำให้ค่าดีเซล ค่าขนส่ง และค่าพลังงานในงานผลิตเหล็กยังสูง
+S		China steel output slips as iron ore stalls	ผลผลิตเหล็กจีนลดลง ขณะที่แร่เหล็กทรงตัว
+EN	Iron ore traded sideways last week. The most active Dalian contract touched 668 yuan a tonne before easing. China's daily hot metal output fell about 0.5% week on week, as northern mills faced environmental curbs and winter maintenance. Better mill margins and thin ore stocks limited the downside. Analysts expect another flat week.
+TH	แร่เหล็กเคลื่อนไหวในกรอบแคบสัปดาห์ที่แล้ว สัญญาที่ซื้อขายมากที่สุดในตลาดต้าเหลียนแตะ 668 หยวนต่อตันก่อนย่อตัว ผลผลิตเหล็กถลุงรายวันของจีนลดลงราว 0.5% จากสัปดาห์ก่อน เพราะโรงงานทางเหนือถูกจำกัดการผลิตด้านสิ่งแวดล้อมและหยุดซ่อมบำรุงช่วงฤดูหนาว ส่วนมาร์จินโรงงานที่ดีขึ้นและสต็อกแร่ที่ต่ำช่วยจำกัดการลดลง นักวิเคราะห์คาดว่าสัปดาห์นี้จะทรงตัวอีก
+IMP	Soft Chinese demand keeps export steel prices weak, which helps buying costs but squeezes trading margins.	อุปสงค์จีนที่อ่อนทำให้ราคาเหล็กส่งออกต่ำ ช่วยลดต้นทุนซื้อ แต่กดมาร์จินธุรกิจเทรดดิ้ง
+S		Crypto: Bitcoin stuck near $59,000 after record ETF outflows	คริปโต: บิทคอยน์ติดอยู่แถว 59,000 ดอลลาร์ หลังเงินไหลออกจาก ETF สูงเป็นประวัติการณ์
+EN	Bitcoin traded near $58,900 on Sunday, about 39% below its January high, and Ether held near $1,634. US spot bitcoin ETFs saw an estimated $5.78 billion of outflows in November, a monthly record. Fed hike bets and higher yields are draining demand for risk assets that pay no income. Sentiment took another hit when the Trump-linked WLFI token crashed more than 50% to a record low. A wallet tied to the project sold about $20 million of Ether at a loss.
+TH	บิทคอยน์ซื้อขายราว 58,900 ดอลลาร์เมื่อวันอาทิตย์ ต่ำกว่าจุดสูงสุดเดือนมกราคมราว 39% ส่วนอีเธอร์ทรงตัวราว 1,634 ดอลลาร์ ETF บิทคอยน์แบบ spot ในสหรัฐฯ มีเงินไหลออกประมาณ 5.78 พันล้านดอลลาร์ในเดือนพฤศจิกายน สูงสุดเป็นประวัติการณ์ การคาดการณ์ว่าเฟดจะขึ้นดอกเบี้ยและผลตอบแทนพันธบัตรที่สูงขึ้นดึงความต้องการออกจากสินทรัพย์เสี่ยงที่ไม่ให้ผลตอบแทน บรรยากาศแย่ลงอีกเมื่อโทเคน WLFI ที่เชื่อมโยงกับทรัมป์ร่วงกว่า 50% สู่จุดต่ำสุดใหม่ หลังกระเป๋าเงินที่ผูกกับโครงการขายอีเธอร์ราว 20 ล้านดอลลาร์แบบขาดทุน
+W	thin	บางเบา (ปริมาณซื้อขายน้อย)	Thin trading means low volume, so prices can move a lot on few orders.	Volume was thin, so the move may not prove durable.
+W	fully priced	สะท้อนในราคาเต็มที่แล้ว	A move is fully priced when markets already treat it as certain.	Futures now show a 25 basis point Fed hike on December 9 as fully priced.
+W	blackout period	ช่วงงดให้ความเห็น	The days before a Fed meeting when officials do not speak about policy.	The Fed entered its blackout period on Saturday, so no more guidance before the meeting.
+W	intervene	เข้าแทรกแซง	When a central bank buys or sells currency to steady its exchange rate.	The Bank of Thailand governor said the central bank stands ready to intervene if swings become excessive.
+W	risk premium	ส่วนเพิ่มความเสี่ยง	Extra price that buyers pay because supply might be disrupted.	Attacks claimed near Saudi and Hormuz shipping kept a risk premium in prices.
+W	hot metal output	ผลผลิตเหล็กถลุง	Molten iron from blast furnaces, a fast proxy for China's steel production.	China's daily hot metal output fell about 0.5% week on week, as northern mills faced environmental curbs and winter maintenance.
+W	outflows	เงินไหลออก	Money that investors pull out of a fund.	US spot bitcoin ETFs saw an estimated $5.78 billion of outflows in November, a monthly record.
+W	baselines	ฐานการผลิตอ้างอิง	The reference output levels used to set each member's quota.	It pushed the decision on 2027 baselines to June, after a review of member capacity stalled.
+Q	If Friday's jobs report is strong, could the Fed signal a second hike in January?
+Q	How far could the baht weaken if the US 10-year yield breaks 5%?
