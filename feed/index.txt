@@ -1,4 +1,5 @@
 # Compound feed: file, type, date, title, created_at, hash (newest first)
+concept-2026-12-01.epub	concept	2026-12-01	Muji's no-brand playbook, from broken mushrooms to 1,412 stores	2026-11-30T23:46:39Z	e69eba671bd8
 concept-2026-11-30.epub	concept	2026-11-30	How do steel service centres make money?	2026-11-30T07:00:00+07:00	45f841034169
 news-2026-11-30.epub	news	2026-11-30	Stocks roar back as markets lock in a Fed hike	2026-11-30T06:14:52+07:00	439704da8401
 concept-2026-11-29.epub	concept	2026-11-29	Efficiency wages: why Henry Ford doubled his workers' pay	2026-11-28T23:45:36+00:00	b6d79f19c26f
@@ -28,4 +29,3 @@ news-2026-11-18.epub	news	2026-11-18	Wall Street slides as Fed hike bets harden;
 concept-2026-11-17.epub	concept	2026-11-17	How Chobani beat Yoplait and Dannon by putting Greek yogurt in the main aisle	2026-11-16T23:45:00Z	d7b7280f5c4a
 news-2026-11-17.epub	news	2026-11-17	Tech Sinks as 10-Year Yield Tops 5% Before Nvidia Test	2026-11-17T06:30:00+07:00	07667334b40d
 concept-2026-11-16.epub	concept	2026-11-16	How Nucor beat Big Steel with scrap, a risky caster and weekly bonuses	2026-11-15T23:46:18+00:00	8bb7ca987830
-news-2026-11-16.epub	news	2026-11-16	Inflation scare puts a Fed hike back on the table	2026-11-15T23:15:31+00:00	83780f3372ff
