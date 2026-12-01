@@ -1,0 +1,44 @@
+TYPE	news
+DATE	2026-12-01
+TITLE	Stocks bounce, but a Fed hike is coming	หุ้นเด้งกลับ แต่เฟดเตรียมขึ้นดอกเบี้ย
+NOTE	US and Thai closes for Monday, Nov 30. Commodities and FX are late Monday quotes. Crypto is the 24-hour change as of Monday evening US time.
+M	S&P 500	7,344.73	+0.65%	
+M	Nasdaq	24,479.21	+1.45%	
+M	SET	1,470.67	+2.11%	
+M	USD/THB	33.89	−0.13%	Late Monday quote
+M	Gold	$3,627	−0.47%	Spot, down 8% in November
+M	Brent	$94.75	+1.39%	Monday morning US time
+M	US 10Y	4.92%	−1 bp	Sources range 4.92% to 4.94%
+M	Iron ore	$90.71/t	+0.02%	62% Fe CFR China
+M	Bitcoin	$58,690	−2.11%	
+M	Ethereum	$1,638	−1.00%	
+S		Wall Street rallies, still ends its worst November since 2008	วอลล์สตรีทพุ่งปิดเดือน แต่ยังเป็นพฤศจิกายนที่แย่ที่สุดตั้งแต่ปี 2008
+EN	US stocks closed November with a strong day. The Nasdaq rose 1.45% and the S&P 500 gained 0.65% as AI names bounced back. Anthropic jumped about 10% and Alphabet climbed more than 7%. Even so, the S&P 500 and Nasdaq still logged their worst November since 2008. Investors now turn to Friday's jobs report, where economists expect only around 80,000 to 90,000 new jobs.
+TH	หุ้นสหรัฐปิดเดือนพฤศจิกายนด้วยวันที่แข็งแกร่ง Nasdaq บวก 1.45% และ S&P 500 บวก 0.65% จากการฟื้นตัวของหุ้นกลุ่ม AI โดย Anthropic พุ่งราว 10% และ Alphabet บวกกว่า 7% อย่างไรก็ตาม S&P 500 และ Nasdaq ยังทำผลงานเดือนพฤศจิกายนแย่ที่สุดนับตั้งแต่ปี 2008 นักลงทุนจับตารายงานการจ้างงานวันศุกร์นี้ ซึ่งคาดว่าจะเพิ่มเพียงราว 80,000 ถึง 90,000 ตำแหน่ง
+S		Markets see a Fed hike next week as a done deal	ตลาดมองว่าเฟดขึ้นดอกเบี้ยสัปดาห์หน้าแน่นอนแล้ว
+EN	A 25 basis point Fed hike at the December 9 meeting is now fully priced. Futures imply about three hikes by mid-2027, with a peak near 4.66%. Core PCE inflation ran at 3.3% in October, and third-quarter GDP was revised up to 4.3%. The 10-year Treasury yield sits near 4.9%, close to the 5% mark.
+TH	การขึ้นดอกเบี้ย 0.25% ของเฟดในการประชุมวันที่ 9 ธันวาคม ถูกสะท้อนในราคาตลาดเต็มที่แล้ว ฟิวเจอร์สบ่งชี้การขึ้นราวสามครั้งภายในกลางปี 2027 โดยจุดสูงสุดใกล้ 4.66% เงินเฟ้อ Core PCE เดือนตุลาคมอยู่ที่ 3.3% และ GDP ไตรมาสสามถูกปรับขึ้นเป็น 4.3% ผลตอบแทนพันธบัตรสหรัฐอายุ 10 ปีอยู่ราว 4.9% ใกล้ระดับ 5%
+IMP	A wider US and Thai rate gap keeps pressure on the baht and raises USD funding costs for imported steel.	ส่วนต่างดอกเบี้ยสหรัฐกับไทยที่กว้างขึ้นกดดันเงินบาท และทำให้ต้นทุนเงินดอลลาร์สำหรับนำเข้าเหล็กสูงขึ้น
+S		BOJ's Ueda opens the door to a December hike	อุเอดะผู้ว่าฯ BOJ เปิดทางขึ้นดอกเบี้ยเดือนธันวาคม
+EN	Bank of Japan Governor Kazuo Ueda said the bank will make appropriate decisions, including at its December 17 to 18 meeting. Markets read this as a strong signal for a hike from 1.25% to 1.5%. He said underlying inflation has roughly reached the 2% target. The yen firmed and Japanese bond yields jumped after his remarks.
+TH	คาซูโอะ อุเอดะ ผู้ว่าการธนาคารกลางญี่ปุ่น กล่าวว่าธนาคารจะตัดสินใจอย่างเหมาะสม รวมถึงในการประชุมวันที่ 17 ถึง 18 ธันวาคม ตลาดตีความว่าเป็นสัญญาณชัดเจนของการขึ้นดอกเบี้ยจาก 1.25% เป็น 1.5% เขาระบุว่าเงินเฟ้อพื้นฐานใกล้เป้าหมาย 2% แล้ว เงินเยนแข็งค่าขึ้นและผลตอบแทนพันธบัตรญี่ปุ่นพุ่งขึ้นหลังคำแถลง
+S		SET jumps 2.1% as short selling curbs return	SET พุ่ง 2.1% หลังกลับมาใช้มาตรการคุมชอร์ตเซล
+EN	The SET index closed at 1,470.67, up 2.11%, on turnover of about 91.9 billion baht. The exchange brought back its uptick rule for short sales from November 30 to December 30. Brokers expect this to ease selling pressure and trigger short covering. DELTA, GULF and the banks led the gains. Separately, the Bank of Thailand plans to lower interest rate ceilings on some loan products next year to ease household debt.
+TH	ดัชนี SET ปิดที่ 1,470.67 จุด บวก 2.11% มูลค่าซื้อขายราว 91.9 พันล้านบาท ตลาดหลักทรัพย์กลับมาใช้กฎ uptick สำหรับการชอร์ตเซลตั้งแต่ 30 พฤศจิกายนถึง 30 ธันวาคม โบรกเกอร์คาดว่าจะช่วยลดแรงขายและกระตุ้นการซื้อคืนหุ้นที่ชอร์ตไว้ DELTA GULF และกลุ่มธนาคารนำตลาด อีกด้านหนึ่ง ธนาคารแห่งประเทศไทยเตรียมลดเพดานดอกเบี้ยสินเชื่อบางประเภทในปีหน้าเพื่อบรรเทาหนี้ครัวเรือน
+IMP	Lower loan rate ceilings could ease consumer credit costs and support furniture and retail demand in 2027.	การลดเพดานดอกเบี้ยสินเชื่ออาจลดภาระผู้บริโภค และหนุนความต้องการเฟอร์นิเจอร์และค้าปลีกในปี 2027
+S		Oil heads for a monthly loss, iron ore finds a floor	น้ำมันปิดเดือนขาดทุน แร่เหล็กเริ่มหาจุดต่ำสุด
+EN	Brent traded around $95 on Monday but fell sharply over November. The Iran risk premium has faded, and Gulf flows have held up despite attacks on ships. OPEC+ again delayed its 2027 quota decision. Iron ore in China rose to a two-week high on mill restocking, while the USD benchmark held near $91 a tonne. China's crude steel output fell to 70.8 million tonnes in October, the lowest since March.
+TH	น้ำมันเบรนท์ซื้อขายราว 95 ดอลลาร์ในวันจันทร์ แต่ลดลงแรงตลอดเดือนพฤศจิกายน ค่าความเสี่ยงจากอิหร่านลดลง และการขนส่งน้ำมันในอ่าวเปอร์เซียยังเดินหน้าได้แม้มีการโจมตีเรือ OPEC+ เลื่อนการตัดสินโควตาปี 2027 ออกไปอีก แร่เหล็กในจีนขึ้นสูงสุดในสองสัปดาห์จากการเติมสต็อกของโรงถลุง ขณะที่ราคาอ้างอิงในดอลลาร์ทรงตัวราว 91 ดอลลาร์ต่อตัน ผลผลิตเหล็กดิบของจีนเดือนตุลาคมลดลงเหลือ 70.8 ล้านตัน ต่ำสุดตั้งแต่เดือนมีนาคม
+IMP	Flat iron ore and weak Chinese output point to stable steel import prices into Thailand near term.	แร่เหล็กที่ทรงตัวและผลผลิตจีนที่อ่อนแอ บ่งชี้ว่าราคาเหล็กนำเข้าสู่ไทยน่าจะทรงตัวในระยะสั้น
+S		Crypto: Bitcoin ends its worst November in years below $60,000	คริปโต: บิทคอยน์ปิดพฤศจิกายนแย่ที่สุดในรอบหลายปี ต่ำกว่า 60,000 ดอลลาร์
+EN	Bitcoin fell about 2% on Monday to near $58,700 and lost roughly 23% in November. It did not follow the stock rebound. US spot bitcoin ETFs saw net outflows of about $5.8 billion in the month, a record. Expectations of more Fed hikes and weakness in AI stocks earlier in the month drove the selling. The RSI is now below 30, an oversold reading, and sentiment sits at extreme fear.
+TH	บิทคอยน์ลดลงราว 2% ในวันจันทร์ มาอยู่ใกล้ 58,700 ดอลลาร์ และร่วงราว 23% ตลอดเดือนพฤศจิกายน โดยไม่ฟื้นตามตลาดหุ้น กองทุน ETF บิทคอยน์ในสหรัฐมีเงินไหลออกสุทธิราว 5.8 พันล้านดอลลาร์ในเดือนนี้ ซึ่งเป็นสถิติสูงสุด แรงขายมาจากความคาดหวังว่าเฟดจะขึ้นดอกเบี้ยอีก และความอ่อนแอของหุ้น AI ช่วงต้นเดือน ตอนนี้ RSI ต่ำกว่า 30 ซึ่งเป็นภาวะขายมากเกินไป และดัชนีความเชื่อมั่นอยู่ในระดับกลัวสุดขีด
+W	fully priced	สะท้อนในราคาเต็มที่แล้ว	Markets already expect the event so completely that prices assume it will happen.	A 25 basis point Fed hike at the December 9 meeting is now fully priced.
+W	risk premium	ส่วนชดเชยความเสี่ยง	The extra price investors pay or demand because of a possible threat.	The Iran risk premium has faded, and Gulf flows have held up despite attacks on ships.
+W	uptick rule	กฎ uptick	A rule that lets traders short sell only at a price above the last trade.	The exchange brought back its uptick rule for short sales from November 30 to December 30.
+W	short covering	การซื้อคืนหุ้นที่ชอร์ตไว้	Buying back borrowed shares to close a short position, which can push prices up.	Brokers expect this to ease selling pressure and trigger short covering.
+W	restocking	การเติมสต็อก	Rebuilding inventory after running it down.	Iron ore in China rose to a two-week high on mill restocking, while the USD benchmark held near $91 a tonne.
+W	net outflows	เงินไหลออกสุทธิ	More money withdrawn from a fund than put in over a period.	US spot bitcoin ETFs saw net outflows of about $5.8 billion in the month, a record.
+W	oversold	ขายมากเกินไป	A level where an asset has fallen so fast that a bounce becomes more likely.	The RSI is now below 30, an oversold reading, and sentiment sits at extreme fear.
+Q	If the Fed hikes on December 9 and the BOJ hikes a week later, which way does the baht move against the yen?
+Q	Could the SET uptick rule rally last once it expires on December 30?
