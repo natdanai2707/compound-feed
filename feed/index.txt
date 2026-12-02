@@ -1,4 +1,5 @@
 # Compound feed: file, type, date, title, created_at, hash (newest first)
+concept-2026-12-02.epub	concept	2026-12-02	The gallon jar of pickles that squeezed Vlasic	2026-12-01T23:45:17Z	aeaa39e50853
 concept-2026-12-01.epub	concept	2026-12-01	Muji's no-brand playbook, from broken mushrooms to 1,412 stores	2026-11-30T23:46:39Z	e69eba671bd8
 news-2026-12-01.epub	news	2026-12-01	Stocks bounce, but a Fed hike is coming	2026-12-01T06:30:00+07:00	616bcb432247
 concept-2026-11-30.epub	concept	2026-11-30	How do steel service centres make money?	2026-11-30T07:00:00+07:00	45f841034169
@@ -28,4 +29,3 @@ news-2026-11-19.epub	news	2026-11-19	Fed hike talk lifts dollar, baht nears 34	2
 concept-2026-11-18.epub	concept	2026-11-18	How Shimano beat Campagnolo and SunTour by selling the whole system	2026-11-18T06:46:37+07:00	487c643212bf
 news-2026-11-18.epub	news	2026-11-18	Wall Street slides as Fed hike bets harden; Nvidia beats after the bell	2026-11-18T06:15:32+07:00	4b1a731bf20c
 concept-2026-11-17.epub	concept	2026-11-17	How Chobani beat Yoplait and Dannon by putting Greek yogurt in the main aisle	2026-11-16T23:45:00Z	d7b7280f5c4a
-news-2026-11-17.epub	news	2026-11-17	Tech Sinks as 10-Year Yield Tops 5% Before Nvidia Test	2026-11-17T06:30:00+07:00	07667334b40d
