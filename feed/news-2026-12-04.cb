@@ -1,0 +1,45 @@
+TYPE	news
+DATE	2026-12-04
+TITLE	Quantum scare hits bitcoin as Fed hike looms	ความกังวลเรื่องควอนตัมถล่มบิตคอยน์ ขณะที่เฟดใกล้ขึ้นดอกเบี้ย
+NOTE	US figures are Thursday Dec 3 closes. SET is the Dec 3 close. Other items are the latest Dec 3 quotes; crypto is the 24-hour change.
+M	S&P 500	7,405.98	+0.06%	
+M	Nasdaq	24,773.02	+0.34%	
+M	SET	1,477.07	+1.37%	
+M	USD/THB	33.98	−0.1%	Dec 3 morning, baht firmer
+M	Gold	$3,753/oz	+2.5%	Dec 3 intraday spot
+M	Brent	$95.87	+0.56%	Dec 3 Asia midday
+M	US 10Y	5.08%	+ slight	Above 5% since Tuesday
+M	Iron ore	$92.58/t	+0.69%	62% Fe benchmark, Dec 3
+M	Bitcoin	~$53,000	−10.8%	Two-year low near $51,400
+M	Ethereum	~$1,586	−4.7%	
+S		Encryption warning splits Wall Street	คำเตือนเรื่องการเข้ารหัสทำให้วอลล์สตรีทแตกเป็นสองฝั่ง
+EN	US stocks ended mixed on Thursday. The S&P 500 was nearly flat and the Nasdaq gained 0.3%, while the Dow slipped 0.2%. A US government warning that AI firms had found flaws in some cryptographic systems sent cybersecurity stocks up more than 13%. Big tech fell instead, with Microsoft down 2% and Meta down 2.9%. Nvidia lost 0.8% as senators questioned its CEO, but chip stocks rallied almost 4%.
+TH	หุ้นสหรัฐฯ ปิดผสมในวันพฤหัสบดี ดัชนี S&P 500 แทบไม่เปลี่ยนแปลง Nasdaq บวก 0.3% ส่วน Dow ลดลง 0.2% คำเตือนจากรัฐบาลสหรัฐฯ ว่าบริษัท AI พบช่องโหว่ในระบบเข้ารหัสบางระบบ ทำให้หุ้นความปลอดภัยไซเบอร์พุ่งกว่า 13% ขณะที่หุ้นบิ๊กเทคร่วง Microsoft ลง 2% และ Meta ลง 2.9% Nvidia ลดลง 0.8% ระหว่างที่วุฒิสมาชิกซักถาม CEO แต่หุ้นชิปโดยรวมพุ่งเกือบ 4%
+S		Fed hike almost locked in, 10-year yield above 5%	เฟดเกือบแน่นอนว่าจะขึ้นดอกเบี้ย บอนด์ 10 ปีเกิน 5%
+EN	Weekly jobless claims fell to 181,000, the lowest in more than 57 years. Traders have largely priced in a quarter-point Fed hike at the December 8 to 9 meeting. Futures also show a more than 70% chance of another hike in January. The US 10-year yield sits near 5.08% and the dollar is at a 21-month high. Friday's November payrolls report is the last big test before the decision.
+TH	ยอดผู้ขอรับสวัสดิการว่างงานรายสัปดาห์ลดลงเหลือ 181,000 ราย ต่ำสุดในรอบกว่า 57 ปี ตลาดสะท้อนการขึ้นดอกเบี้ย 0.25% ของเฟดในการประชุมวันที่ 8 ถึง 9 ธันวาคมไปแล้วเกือบทั้งหมด และฟิวเจอร์สยังให้โอกาสกว่า 70% ที่จะขึ้นอีกครั้งในเดือนมกราคม ผลตอบแทนพันธบัตรสหรัฐฯ 10 ปีอยู่ราว 5.08% และดอลลาร์แข็งค่าสุดในรอบ 21 เดือน ตัวเลขการจ้างงานนอกภาคเกษตรเดือนพฤศจิกายนในคืนวันศุกร์คือบททดสอบใหญ่สุดก่อนการตัดสินใจ
+IMP	A wider US-Thai rate gap keeps pressure on the baht and on your USD import costs.	ส่วนต่างดอกเบี้ยสหรัฐฯ กับไทยที่กว้างขึ้นกดดันค่าเงินบาทและต้นทุนนำเข้าที่จ่ายเป็นดอลลาร์
+S		Hormuz mine strikes keep Brent near $96, gold jumps	เหตุเรือชนทุ่นระเบิดที่ฮอร์มุซดันเบรนต์ใกล้ 96 ดอลลาร์ ทองคำพุ่ง
+EN	Brent rose for a third straight session to near $96 a barrel. Iran reported more tankers hitting sea mines in the Strait of Hormuz, and talks with the US show little progress. A rise in US crude stocks limited the gain. Gold jumped about 2.5% to above $3,750 an ounce. Analysts linked part of the move to short covering after a recent selloff, plus safe-haven demand.
+TH	น้ำมันดิบเบรนต์ขึ้นเป็นวันที่สามติดต่อกันมาใกล้ 96 ดอลลาร์ต่อบาร์เรล อิหร่านรายงานว่ามีเรือบรรทุกน้ำมันชนทุ่นระเบิดในช่องแคบฮอร์มุซเพิ่มขึ้น และการเจรจากับสหรัฐฯ แทบไม่คืบหน้า สต็อกน้ำมันดิบสหรัฐฯ ที่เพิ่มขึ้นช่วยจำกัดการขึ้น ทองคำพุ่งราว 2.5% เกิน 3,750 ดอลลาร์ต่อออนซ์ นักวิเคราะห์มองว่าส่วนหนึ่งมาจากการปิดสถานะขายชอร์ตหลังราคาร่วงก่อนหน้านี้ บวกกับแรงซื้อสินทรัพย์ปลอดภัย
+IMP	Higher diesel and freight costs feed into steel delivery and import prices in Thailand.	ค่าดีเซลและค่าขนส่งที่สูงขึ้นส่งผลต่อต้นทุนขนส่งเหล็กและราคานำเข้าในไทย
+S		SET rebounds 1.4% on DELTA	SET ดีดกลับ 1.4% นำโดย DELTA
+EN	The SET closed at 1,477.07, up 1.37%, on turnover of 76.8 billion baht. Electronics led the rebound, with DELTA up 9%. Progress on the TISA project, which may reach the Cabinet within two weeks, also helped. KKP Research recently cut its 2027 growth forecast to 2.6% and expects the Bank of Thailand to hold at 1.00% through 2027. The baht traded near 33.98 per dollar on Thursday morning.
+TH	SET ปิดที่ 1,477.07 จุด บวก 1.37% มูลค่าซื้อขาย 76.8 พันล้านบาท หุ้นกลุ่มอิเล็กทรอนิกส์นำการฟื้นตัว โดย DELTA บวก 9% ความคืบหน้าของโครงการ TISA ที่อาจเข้าคณะรัฐมนตรีภายในสองสัปดาห์ช่วยหนุนด้วย KKP Research เพิ่งลดคาดการณ์การเติบโตปี 2027 เหลือ 2.6% และคาดว่า ธปท. จะคงดอกเบี้ยที่ 1.00% ตลอดปี 2027 ค่าเงินบาทเคลื่อนไหวราว 33.98 บาทต่อดอลลาร์เมื่อเช้าวันพฤหัสบดี
+IMP	A flat 1.00% policy rate keeps Thai borrowing cheap while US rates rise.	ดอกเบี้ยนโยบายที่คงไว้ 1.00% ทำให้ต้นทุนกู้ยืมในไทยยังต่ำ ขณะที่ดอกเบี้ยสหรัฐฯ สูงขึ้น
+S		Iron ore stuck near $92 as China mills hold back	แร่เหล็กติดอยู่แถว 92 ดอลลาร์ โรงถลุงจีนยังชะลอซื้อ
+EN	The iron ore benchmark edged up 0.7% to about $92.6 a ton on Thursday. Dalian futures rose 0.5% to 675 yuan. China's hot metal output is at a yearly low, and mills buy only as needed. Port stocks remain high and winter restocking has not started. Traders expect prices to stay range-bound with a weaker bias.
+TH	ราคาแร่เหล็กอ้างอิงขยับขึ้น 0.7% มาอยู่ราว 92.6 ดอลลาร์ต่อตันในวันพฤหัสบดี ฟิวเจอร์สต้าเหลียนบวก 0.5% ที่ 675 หยวน ปริมาณการผลิตเหล็กถลุงของจีนอยู่ระดับต่ำสุดของปี และโรงถลุงซื้อเท่าที่จำเป็น สต็อกที่ท่าเรือยังสูงและยังไม่เริ่มสะสมสต็อกช่วงหน้าหนาว เทรดเดอร์คาดว่าราคาจะแกว่งในกรอบโดยมีแนวโน้มอ่อนตัว
+IMP	Soft Chinese demand keeps export steel cheap, which helps your buying but squeezes trading margins.	ดีมานด์จีนที่อ่อนทำให้เหล็กส่งออกราคาถูก ดีต่อการซื้อแต่บีบมาร์จิ้นการค้าเหล็ก
+S		Crypto: Bitcoin hits two-year low on quantum warning	คริปโต: บิตคอยน์ร่วงต่ำสุดในรอบสองปีจากคำเตือนเรื่องควอนตัม
+EN	Bitcoin fell about 11% to near $53,000 after briefly dropping below $52,000. The trigger was a US warning urging a fast move to post-quantum encryption. Bitcoin relies on elliptic curve cryptography, the type tech leaders flagged as at risk. Over $2 billion of leveraged bets were wiped out in liquidations. Ether fell less, about 4.7%, as traders credited Ethereum's earlier quantum research. Bitcoin Core developers plan to draft fixes by the end of January 2027.
+TH	บิตคอยน์ร่วงราว 11% มาใกล้ 53,000 ดอลลาร์ หลังหลุด 52,000 ดอลลาร์ชั่วคราว ตัวจุดชนวนคือคำเตือนจากสหรัฐฯ ที่เร่งให้เปลี่ยนไปใช้การเข้ารหัสแบบทนควอนตัม บิตคอยน์ใช้การเข้ารหัสแบบเส้นโค้งวงรี ซึ่งผู้นำวงการเทคระบุว่ามีความเสี่ยง สถานะที่ใช้เลเวอเรจกว่า 2 พันล้านดอลลาร์ถูกบังคับปิด อีเธอร์ร่วงน้อยกว่าราว 4.7% เพราะเทรดเดอร์ให้เครดิตงานวิจัยด้านควอนตัมของ Ethereum ที่เริ่มไว้ก่อน นักพัฒนา Bitcoin Core วางแผนร่างแนวทางแก้ไขให้เสร็จภายในสิ้นเดือนมกราคม 2027
+W	priced in	สะท้อนในราคาแล้ว	When markets have already adjusted prices for an expected event.	Traders have largely priced in a quarter-point Fed hike at the December 8 to 9 meeting.
+W	short covering	การปิดสถานะขายชอร์ต	Buying back assets sold short, which can push prices up quickly.	Analysts linked part of the move to short covering after a recent selloff, plus safe-haven demand.
+W	safe-haven demand	แรงซื้อสินทรัพย์ปลอดภัย	Buying of assets like gold when investors fear risk.	Analysts linked part of the move to short covering after a recent selloff, plus safe-haven demand.
+W	range-bound	แกว่งในกรอบ	Moving up and down within a narrow band without a clear trend.	Traders expect prices to stay range-bound with a weaker bias.
+W	hot metal output	ปริมาณการผลิตเหล็กถลุง	Molten iron made in blast furnaces, a key gauge of iron ore demand.	China's hot metal output is at a yearly low, and mills buy only as needed.
+W	post-quantum encryption	การเข้ารหัสแบบทนควอนตัม	Encryption designed to resist attacks from future quantum computers.	The trigger was a US warning urging a fast move to post-quantum encryption.
+W	liquidations	การบังคับปิดสถานะ	Forced closing of leveraged positions when margin runs out.	Over $2 billion of leveraged bets were wiped out in liquidations.
+Q	If the Fed hikes twice by January, how far could USD/THB move and what does that do to steel import costs?
+Q	Could the quantum warning spread from crypto to bank and payment security stocks in Asia?
