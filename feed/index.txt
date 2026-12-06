@@ -1,4 +1,5 @@
 # Compound feed: file, type, date, title, created_at, hash (newest first)
+concept-2026-12-06.epub	concept	2026-12-06	Survivorship bias: the bombers that never came home	2026-12-05T23:46:18Z	1f8bbb3d421f
 concept-2026-12-05.epub	concept	2026-12-05	The year Siam Cement sold 57 companies to repay every baht	2026-12-04T23:58:00Z	293ed224c8d4
 news-2026-12-05.epub	news	2026-12-05	Jobs shock and AI doubts hit markets as Fed hike looms	2026-12-04T23:15:00Z	14e039df288e
 concept-2026-12-04.epub	concept	2026-12-04	RJR Nabisco: the biggest buyout of the 1980s, and who paid	2026-12-03T23:45:22Z	6770ee5b26f0
@@ -28,4 +29,3 @@ news-2026-11-23.epub	news	2026-11-23	AI chip rout drags Wall Street into correct
 concept-2026-11-22.epub	concept	2026-11-22	How Dyson beat Hoover by killing the vacuum bag	2026-11-21T23:45:12+00:00	5ffd5c09c68a
 news-2026-11-22.epub	news	2026-11-22	AI selloff drags Wall Street into a correction	2026-11-21T23:15:33+00:00	f79577677a51
 concept-2026-11-21.epub	concept	2026-11-21	How Haidilao won China's crowded hot pot market by selling service	2026-11-20T23:46:12+00:00	352eac41cdd9
-news-2026-11-21.epub	news	2026-11-21	AI rout sends Wall Street into correction as Fed hike looms	2026-11-20T23:30:00Z	30e67e471c9d
