@@ -1,0 +1,47 @@
+TYPE	news
+DATE	2026-12-07
+TITLE	AI jitters and a hawkish Fed hit risk assets	ความกังวลเรื่อง AI และเฟดสายเหยี่ยวกดดันสินทรัพย์เสี่ยง
+NOTE	Weekend edition: stocks, bonds, FX and commodities are Friday Dec 4 closes; crypto is as of Sunday Dec 6.
+M	S&P 500	7,297.07	−1.47%	
+M	Nasdaq	24,186.78	−2.37%	
+M	SET	1,467.22	−0.67%	
+M	USD/THB	33.99	+0.50%	Baht weaker
+M	Gold	$3,820/oz	+1.30%	
+M	Brent	$91.39	−1.70%	Down about 4% on the week
+M	US 10Y	5.02%	−5 bp	
+M	Iron ore	$92.20/t	+1.7%	Weekly change
+M	Bitcoin	$46,529	+8.2%	Sunday, 24h
+M	Ethereum	$1,444	+8.7%	Sunday, 24h
+S		Nvidia stumble drags Wall Street lower	Nvidia สะดุด ฉุดวอลล์สตรีทร่วง
+EN	US stocks fell hard on Friday. The S&P 500 lost 1.47% and the Nasdaq dropped 2.37%, with tech the weakest sector. Nvidia sank about 8% after a report that it would miss the deadline for its quarterly filing while it reviews risk disclosures tied to the scandal around CEO Jensen Huang. A separate report that OpenAI is trailing its revenue targets added to doubts about the payoff from AI spending. The selling reached Asia too, where electronics names such as DELTA pulled the SET lower.
+TH	หุ้นสหรัฐฯ ร่วงแรงเมื่อวันศุกร์ S&P 500 ลดลง 1.47% และ Nasdaq ลดลง 2.37% โดยกลุ่มเทคโนโลยีอ่อนแอที่สุด หุ้น Nvidia ดิ่งราว 8% หลังมีรายงานว่าบริษัทจะส่งรายงานงบการเงินรายไตรมาสไม่ทันกำหนด ระหว่างที่ทบทวนการเปิดเผยความเสี่ยงที่เกี่ยวกับกรณีอื้อฉาวของซีอีโอ Jensen Huang อีกรายงานหนึ่งระบุว่า OpenAI ทำรายได้ต่ำกว่าเป้า ยิ่งเพิ่มความสงสัยว่าการลงทุนด้าน AI จะคุ้มค่าหรือไม่ แรงขายลามมาถึงเอเชีย โดยหุ้นอิเล็กทรอนิกส์อย่าง DELTA ฉุด SET ให้ปรับลง
+IMP	Thai electronics stocks trade on the AI story, so more AI doubt means more pressure on the SET.	หุ้นอิเล็กทรอนิกส์ไทยเคลื่อนไหวตามกระแส AI ความกังวลเรื่อง AI ที่มากขึ้นจึงกดดัน SET มากขึ้น
+S		Fed likely to hike even as jobs shrink	เฟดมีแนวโน้มขึ้นดอกเบี้ย แม้ตำแหน่งงานหดตัว
+EN	US nonfarm payrolls fell by 6,000 in November, far below the forecast of a 90,000 gain. Earlier months were also revised down. Wage growth slowed to 3.0%, the weakest pace since the pandemic. Even so, markets still expect the Fed to raise rates by 25 basis points on December 9, to a range of 4.00% to 4.25%. The 10-year Treasury yield eased to 5.02% after the data, but long-term borrowing costs remain high.
+TH	การจ้างงานนอกภาคเกษตรของสหรัฐฯ ลดลง 6,000 ตำแหน่งในเดือนพฤศจิกายน ต่ำกว่าที่คาดว่าจะเพิ่ม 90,000 ตำแหน่งอย่างมาก ตัวเลขเดือนก่อนหน้าก็ถูกปรับลดลงด้วย การเติบโตของค่าจ้างชะลอลงเหลือ 3.0% ต่ำสุดนับตั้งแต่ช่วงโรคระบาด ถึงอย่างนั้น ตลาดยังคาดว่าเฟดจะขึ้นดอกเบี้ย 25 basis points ในวันที่ 9 ธันวาคม ไปอยู่ที่ช่วง 4.00% ถึง 4.25% อัตราผลตอบแทนพันธบัตรรัฐบาลสหรัฐฯ อายุ 10 ปีลดลงมาที่ 5.02% หลังตัวเลขออก แต่ต้นทุนการกู้ยืมระยะยาวยังสูงอยู่
+IMP	A wider US and Thai rate gap keeps pressure on the baht and on dollar funding costs.	ส่วนต่างดอกเบี้ยสหรัฐฯ กับไทยที่กว้างขึ้นยังกดดันค่าเงินบาทและต้นทุนการกู้เป็นดอลลาร์
+S		Baht slides toward 34 as Bank of Thailand holds	บาทอ่อนเข้าใกล้ 34 ขณะที่ ธปท. คงดอกเบี้ย
+EN	The baht weakened to about 33.99 per dollar on Friday and is down roughly 1.6% over the past month. The Bank of Thailand has kept its policy rate at 1.00% for four straight meetings while the Fed tightens. That yield gap makes the baht less attractive to hold. Thai headline inflation slowed to 3.13% in November from 3.9% in October, below forecasts. Governor Vitai Ratanakorn has said the central bank could hike if inflation runs hotter than expected.
+TH	เงินบาทอ่อนค่าลงไปที่ราว 33.99 บาทต่อดอลลาร์เมื่อวันศุกร์ และอ่อนลงราว 1.6% ในรอบหนึ่งเดือน ธนาคารแห่งประเทศไทยคงดอกเบี้ยนโยบายที่ 1.00% มาสี่ครั้งติดต่อกัน ขณะที่เฟดกำลังคุมเข้ม ส่วนต่างผลตอบแทนนี้ทำให้การถือเงินบาทน่าสนใจน้อยลง เงินเฟ้อทั่วไปของไทยชะลอลงเหลือ 3.13% ในเดือนพฤศจิกายน จาก 3.9% ในเดือนตุลาคม ต่ำกว่าที่คาด ผู้ว่าการ วิทัย รัตนากร กล่าวว่า ธปท. อาจขึ้นดอกเบี้ยหากเงินเฟ้อสูงกว่าที่คาด
+IMP	A weaker baht makes dollar-priced steel, raw materials and imports more expensive.	บาทที่อ่อนลงทำให้เหล็ก วัตถุดิบ และสินค้านำเข้าที่ตั้งราคาเป็นดอลลาร์แพงขึ้น
+S		Oil gives back its Hormuz premium as gold climbs	น้ำมันคืนส่วนเพิ่มจากเหตุช่องแคบฮอร์มุซ ขณะที่ทองคำขึ้น
+EN	Brent jumped on Tuesday after reports that several tankers hit naval mines in the Strait of Hormuz. That risk premium faded within a day when US crude inventories rose by 3.3 million barrels, a fourth straight weekly build. Brent closed Friday at $91.39, down about 4% for the week. OPEC+ kept its output unchanged. Gold went the other way and rose to about $3,820 an ounce as the weak jobs data lifted demand.
+TH	ราคาน้ำมันเบรนท์พุ่งขึ้นเมื่อวันอังคาร หลังมีรายงานว่าเรือบรรทุกน้ำมันหลายลำชนทุ่นระเบิดในช่องแคบฮอร์มุซ แต่ส่วนเพิ่มจากความเสี่ยงนี้หายไปภายในวันเดียว เมื่อสต็อกน้ำมันดิบสหรัฐฯ เพิ่มขึ้น 3.3 ล้านบาร์เรล เพิ่มขึ้นเป็นสัปดาห์ที่สี่ติดต่อกัน เบรนท์ปิดวันศุกร์ที่ 91.39 ดอลลาร์ ลดลงราว 4% ในรอบสัปดาห์ กลุ่ม OPEC+ คงกำลังการผลิตไว้เท่าเดิม ส่วนทองคำเคลื่อนไหวสวนทาง ขึ้นไปราว 3,820 ดอลลาร์ต่อออนซ์ เพราะตัวเลขจ้างงานที่อ่อนแอหนุนความต้องการ
+IMP	Lower Brent eases Thai fuel and freight costs, but the Hormuz risk can return fast.	เบรนท์ที่ลดลงช่วยลดต้นทุนน้ำมันและค่าขนส่งในไทย แต่ความเสี่ยงที่ฮอร์มุซกลับมาได้เร็ว
+S		Iron ore edges up on China restocking hopes	แร่เหล็กขยับขึ้น จากความหวังว่าโรงงานจีนจะเติมสต็อก
+EN	Iron ore rose about 1.7% last week to $92.20 a tonne. Traders expect Chinese mills to rebuild stocks before winter. But steel demand is in its seasonal off-season, and blast furnace use sits near annual lows. China's official manufacturing PMI edged up to 49.4, still below the 50 line. The picture is a slow and fragile recovery, not a rebound.
+TH	แร่เหล็กขึ้นราว 1.7% ในสัปดาห์ที่แล้ว ไปอยู่ที่ 92.20 ดอลลาร์ต่อตัน นักค้าคาดว่าโรงงานเหล็กจีนจะเติมสต็อกก่อนฤดูหนาว แต่ความต้องการเหล็กอยู่ในช่วงนอกฤดูกาล และอัตราการใช้เตาถลุงเหล็กอยู่ใกล้ระดับต่ำสุดของปี ดัชนี PMI ภาคการผลิตทางการของจีนขยับขึ้นเป็น 49.4 แต่ยังต่ำกว่าเส้น 50 ภาพรวมคือการฟื้นตัวแบบช้าและเปราะบาง ไม่ใช่การดีดตัวกลับ
+IMP	Stable ore costs and soft Chinese demand mean little upward pressure on imported steel prices for now.	ต้นทุนแร่ที่ทรงตัวและความต้องการจีนที่อ่อนแอ ทำให้ราคาเหล็กนำเข้ายังไม่มีแรงดันขึ้นมากในตอนนี้
+S		Crypto: Bitcoin rebounds after quantum scare	คริปโต: บิตคอยน์ฟื้นตัวหลังความกลัวเรื่องควอนตัม
+EN	Bitcoin jumped about 8% to roughly $46,500 on Sunday, and Ether rose almost 9%. The bounce followed a brutal week in which Bitcoin lost about 25% and touched a low near $41,400, its weakest since February 2024. The trigger was a report that researchers at OpenAI and Anthropic had found weaknesses in some widely used encryption. Both companies later played down the threat, which calmed traders. Still, more than $4.4 billion of positions were wiped out in forced liquidations, and Standard Chartered cut its year-end target to $60,000.
+TH	บิตคอยน์พุ่งขึ้นราว 8% ไปอยู่ที่ประมาณ 46,500 ดอลลาร์เมื่อวันอาทิตย์ และอีเธอร์ขึ้นเกือบ 9% การดีดตัวครั้งนี้ตามหลังสัปดาห์ที่หนักหน่วง ซึ่งบิตคอยน์ลดลงราว 25% และแตะจุดต่ำใกล้ 41,400 ดอลลาร์ ต่ำสุดตั้งแต่กุมภาพันธ์ 2024 ชนวนคือรายงานว่านักวิจัยของ OpenAI และ Anthropic พบจุดอ่อนในการเข้ารหัสบางแบบที่ใช้กันแพร่หลาย ต่อมาทั้งสองบริษัทออกมาลดความกังวลเรื่องภัยคุกคาม ทำให้นักลงทุนสงบลง ถึงอย่างนั้น สถานะมูลค่ากว่า 4.4 พันล้านดอลลาร์ถูกล้างออกจากการบังคับขายปิดสถานะ และ Standard Chartered ลดเป้าราคาสิ้นปีลงเหลือ 60,000 ดอลลาร์
+W	quarterly filing	รายงานงบการเงินรายไตรมาส	The financial report a US listed company must file with the SEC every quarter.	Nvidia sank about 8% after a report that it would miss the deadline for its quarterly filing while it reviews risk disclosures tied to the scandal around CEO Jensen Huang.
+W	risk disclosures	การเปิดเผยข้อมูลความเสี่ยง	The section of a report where a company describes the main risks to its business.	Nvidia sank about 8% after a report that it would miss the deadline for its quarterly filing while it reviews risk disclosures tied to the scandal around CEO Jensen Huang.
+W	nonfarm payrolls	การจ้างงานนอกภาคเกษตร	The monthly US count of jobs added or lost outside farming.	US nonfarm payrolls fell by 6,000 in November, far below the forecast of a 90,000 gain.
+W	basis points	จุดพื้นฐาน (0.01%)	A unit for rates where one basis point equals 0.01 percentage point.	Even so, markets still expect the Fed to raise rates by 25 basis points on December 9, to a range of 4.00% to 4.25%.
+W	yield gap	ส่วนต่างผลตอบแทน	The difference in interest rates or bond yields between two countries or assets.	That yield gap makes the baht less attractive to hold.
+W	risk premium	ส่วนชดเชยความเสี่ยง	The extra price buyers pay, or return investors demand, because of a perceived danger.	That risk premium faded within a day when US crude inventories rose by 3.3 million barrels, a fourth straight weekly build.
+W	off-season	ช่วงนอกฤดูกาล	A period of the year when demand is normally weak.	But steel demand is in its seasonal off-season, and blast furnace use sits near annual lows.
+W	forced liquidations	การบังคับขายปิดสถานะ	When an exchange closes leveraged positions because the trader no longer has enough margin.	Still, more than $4.4 billion of positions were wiped out in forced liquidations, and Standard Chartered cut its year-end target to $60,000.
+Q	If the Fed hikes on December 9 while the Bank of Thailand holds at 1%, how far could USD/THB move in Q1, and is it worth hedging dollar payables now?
+Q	Does a slower AI spending cycle change the outlook for Thai electronics exporters such as DELTA?
