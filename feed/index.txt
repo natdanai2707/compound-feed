@@ -1,4 +1,5 @@
 # Compound feed: file, type, date, title, created_at, hash (newest first)
+concept-2026-12-07.epub	concept	2026-12-07	How a hotel's profit is split: owner, brand and booking site	2026-12-06T23:45:10Z	051da988b6de
 concept-2026-12-06.epub	concept	2026-12-06	Survivorship bias: the bombers that never came home	2026-12-05T23:46:18Z	1f8bbb3d421f
 news-2026-12-06.epub	news	2026-12-06	AI Doubts and a Hawkish Fed Shake Markets	2026-12-05T23:25:00Z	69215d980d41
 concept-2026-12-05.epub	concept	2026-12-05	The year Siam Cement sold 57 companies to repay every baht	2026-12-04T23:58:00Z	293ed224c8d4
@@ -28,4 +29,3 @@ news-2026-11-24.epub	news	2026-11-24	Huang returns, Wall Street roars, but the d
 concept-2026-11-23.epub	concept	2026-11-23	How Hermès built a 41% margin luxury house by selling less than it could	2026-11-23T06:50:00+07:00	bf0e0c47a63e
 news-2026-11-23.epub	news	2026-11-23	AI chip rout drags Wall Street into correction	2026-11-23T06:40:00+07:00	fcffac22524e
 concept-2026-11-22.epub	concept	2026-11-22	How Dyson beat Hoover by killing the vacuum bag	2026-11-21T23:45:12+00:00	5ffd5c09c68a
-news-2026-11-22.epub	news	2026-11-22	AI selloff drags Wall Street into a correction	2026-11-21T23:15:33+00:00	f79577677a51
