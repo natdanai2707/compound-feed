@@ -1,0 +1,47 @@
+TYPE	news
+DATE	2026-12-08
+TITLE	Fed hike looms as AI chip rout drags markets	เฟดใกล้ขึ้นดอกเบี้ย ขณะหุ้นชิป AI ร่วงฉุดตลาด
+NOTE	US figures are Monday Dec 7 closes. SET and USD/THB are Friday Dec 4 closes. Brent is Monday Asian trade. Crypto as of Monday evening US time.
+M	S&P 500	7,222.54	−1.02%	
+M	Nasdaq	23,826.04	−1.49%	
+M	SET	1,467.22	−0.67%	Dec 4 close; Dec 7 close not confirmed
+M	USD/THB	34.07	+0.24	Dec 4 close; change vs that day's open
+M	Gold	$3,781/oz	−0.77%	
+M	Brent	$92.9/bbl	+1.4%	Asian trade; US crude later closed −2.24%
+M	US 10Y	5.00%	−0.02 pt	vs 5.016% early Monday
+M	Iron ore 61% Fe	$91.35/t	−0.65%	MMI seaborne index
+M	Bitcoin	$47,766	+2.96%	Monday evening session change
+M	Ethereum	$1,456	+1.72%	Monday evening session change
+S		Fed set to raise rates as stocks slide	เฟดเตรียมขึ้นดอกเบี้ย ขณะหุ้นสหรัฐร่วง
+EN	Wall Street fell on Monday as investors braced for a Federal Reserve decision on Wednesday. The S&P 500 lost 1.02% to 7,222.54 and the Nasdaq dropped 1.49%. Markets have fully priced in a quarter-point hike to a range of 4.00% to 4.25%, with inflation still near 3.8% on the Fed's preferred gauge. Tesla sank 10.36% after it ended merger talks with SpaceX. November CPI on Thursday is the next big test.
+TH	หุ้นวอลล์สตรีทปรับลงเมื่อวันจันทร์ ขณะนักลงทุนรอผลประชุมธนาคารกลางสหรัฐ (เฟด) ในวันพุธ ดัชนี S&P 500 ลดลง 1.02% มาอยู่ที่ 7,222.54 จุด และ Nasdaq ลดลง 1.49% ตลาดสะท้อนการขึ้นดอกเบี้ย 0.25% สู่กรอบ 4.00% ถึง 4.25% ไว้เต็มที่แล้ว เพราะเงินเฟ้อตามมาตรวัดที่เฟดใช้ยังอยู่ราว 3.8% หุ้น Tesla ดิ่ง 10.36% หลังยุติการเจรจาควบรวมกับ SpaceX ตัวเลข CPI เดือนพฤศจิกายนในวันพฤหัสบดีคือบททดสอบถัดไป
+IMP	A higher Fed rate keeps the dollar firm and adds pressure on the baht and Thai borrowing costs.	ดอกเบี้ยเฟดที่สูงขึ้นทำให้ดอลลาร์แข็ง และกดดันค่าเงินบาทกับต้นทุนการกู้ยืมในไทย
+S		AI chip rout hits Taiwan and Delta	หุ้นชิป AI ถูกเทขาย กระทบไต้หวันและเดลต้า
+EN	Chip stocks had a second bad day. The Philadelphia chip index fell 3.96% after Nvidia said it is reviewing some shipments of controlled products in Taiwan and delayed its quarterly filing. Nvidia dropped 5.72%. In Taipei, the Taiex fell 5.07%, and Delta Electronics closed limit down. Delta's Thai unit also fell about 4% in Bangkok on Monday.
+TH	หุ้นชิปร่วงต่อเป็นวันที่สอง ดัชนีชิปฟิลาเดลเฟียลดลง 3.96% หลัง Nvidia แจ้งว่ากำลังตรวจสอบการส่งสินค้าควบคุมบางรายการในไต้หวัน และเลื่อนการยื่นรายงานรายไตรมาส หุ้น Nvidia ลดลง 5.72% ที่ไทเป ดัชนี Taiex ลดลง 5.07% และหุ้น Delta Electronics ปิดลดลงเต็มเพดาน หุ้นเดลต้าในไทยก็ลดลงราว 4% ในวันจันทร์
+IMP	Delta Electronics Thailand is a heavy SET weight, so AI hardware selling can drag the Thai index.	DELTA มีน้ำหนักสูงใน SET แรงขายหุ้นฮาร์ดแวร์ AI จึงถ่วงดัชนีหุ้นไทยได้
+S		Oil swings, gold slips on firm dollar	น้ำมันผันผวน ทองคำอ่อนตัวจากดอลลาร์แข็ง
+EN	Oil swung on Monday. Brent rose 1.4% to about $92.9 a barrel in Asian trade after attacks on tankers off the UAE's eastern coast. The gain did not hold, and US crude closed 2.24% lower at $81.29. Gulf loadings are back near 80% of pre-war levels, and the IEA warns of a possible surplus. Gold fell 0.77% to $3,781 an ounce as the dollar held near its high for the year.
+TH	ราคาน้ำมันผันผวนในวันจันทร์ น้ำมันเบรนท์ขึ้น 1.4% สู่ราว 92.9 ดอลลาร์ต่อบาร์เรลในช่วงตลาดเอเชีย หลังมีการโจมตีเรือบรรทุกน้ำมันนอกชายฝั่งตะวันออกของยูเออี แต่ราคาไม่สามารถยืนได้ และน้ำมันดิบสหรัฐปิดลดลง 2.24% ที่ 81.29 ดอลลาร์ การขนส่งน้ำมันจากอ่าวเปอร์เซียฟื้นกลับมาราว 80% ของระดับก่อนสงคราม และ IEA เตือนว่าอาจเกิดอุปทานส่วนเกิน ทองคำลดลง 0.77% สู่ 3,781 ดอลลาร์ต่อออนซ์ เพราะดอลลาร์ยังอยู่ใกล้ระดับสูงสุดของปี
+IMP	Oil near $90 keeps Thai fuel and freight costs high, while weaker gold tends to pull the baht down.	น้ำมันราว 90 ดอลลาร์ทำให้ต้นทุนเชื้อเพลิงและค่าขนส่งในไทยยังสูง ขณะที่ทองคำอ่อนตัวมักกดเงินบาทให้อ่อนลง
+S		Baht near 34 as no-confidence debate starts	บาทใกล้ 34 ขณะศึกอภิปรายไม่ไว้วางใจเริ่มต้น
+EN	The baht closed Friday at 34.07 per dollar, near a 19-month low. Foreign investors were net sellers of about 6.6 billion baht in Thai bonds that day, and the SET fell 0.67% to 1,467.22. A five-day no-confidence debate against 18 ministers runs until Friday. Headline inflation slowed to 3.13% in November, below forecasts. Kasikornbank sees the baht between 33.70 and 34.20 this week, and the Bank of Thailand meets on December 23.
+TH	เงินบาทปิดวันศุกร์ที่ 34.07 บาทต่อดอลลาร์ ใกล้ระดับอ่อนสุดในรอบ 19 เดือน วันนั้นนักลงทุนต่างชาติขายสุทธิพันธบัตรไทยราว 6,600 ล้านบาท และ SET ลดลง 0.67% มาอยู่ที่ 1,467.22 จุด การอภิปรายไม่ไว้วางใจรัฐมนตรี 18 คนจะดำเนินไปห้าวันจนถึงวันศุกร์ เงินเฟ้อทั่วไปเดือนพฤศจิกายนชะลอลงเหลือ 3.13% ต่ำกว่าที่ตลาดคาด ธนาคารกสิกรไทยคาดเงินบาทสัปดาห์นี้อยู่ในกรอบ 33.70 ถึง 34.20 และ ธปท. จะประชุมในวันที่ 23 ธันวาคม
+IMP	A baht near 34 makes imported steel and equipment dearer, while softer inflation gives the BoT room to hold rates.	บาทที่ใกล้ 34 ทำให้เหล็กและเครื่องจักรนำเข้าแพงขึ้น ขณะที่เงินเฟ้อที่ชะลอลงเปิดช่องให้ ธปท. คงดอกเบี้ยได้
+S		Iron ore eases as port stocks build	แร่เหล็กอ่อนตัว สต็อกที่ท่าเรือเพิ่มขึ้น
+EN	Iron ore prices dipped on Monday. The MMI 61% Fe seaborne index fell 0.65% to $91.35 a tonne. Rising shipments and higher port stocks in China add supply pressure. Chinese mills have not yet started winter restocking, so analysts expect prices to move sideways for now.
+TH	ราคาแร่เหล็กลดลงในวันจันทร์ ดัชนี MMI แร่เหล็ก 61% Fe ทางทะเลลดลง 0.65% สู่ 91.35 ดอลลาร์ต่อตัน การส่งออกที่เพิ่มขึ้นและสต็อกที่ท่าเรือจีนที่สูงขึ้นสร้างแรงกดดันด้านอุปทาน โรงงานเหล็กจีนยังไม่เริ่มสะสมสต็อกสำหรับฤดูหนาว นักวิเคราะห์จึงคาดว่าราคาจะทรงตัวในระยะสั้น
+IMP	Soft iron ore keeps regional steel prices in check, so there is little near-term cost push for steel buyers.	แร่เหล็กที่อ่อนตัวช่วยจำกัดราคาเหล็กในภูมิภาค แรงกดดันด้านต้นทุนสำหรับผู้ซื้อเหล็กในระยะสั้นจึงมีไม่มาก
+S		Crypto: Bitcoin rebounds as encryption scare fades	คริปโต: บิตคอยน์ฟื้นตัว หลังความกังวลเรื่องการเข้ารหัสคลี่คลาย
+EN	Bitcoin climbed back to about $47,800 on Monday after dropping near $40,800 on Saturday. Worries about the safety of encryption drove the fall, and more than $4 billion of leveraged positions were liquidated. On Saturday, OpenAI and Anthropic said the flaws they found in parts of internet encryption pose no immediate threat, and bitcoin jumped. Still, US spot bitcoin ETFs saw outflows of about $1.8 billion last week, so big investors remain cautious.
+TH	บิตคอยน์ฟื้นกลับมาราว 47,800 ดอลลาร์ในวันจันทร์ หลังร่วงลงใกล้ 40,800 ดอลลาร์ในวันเสาร์ ความกังวลเรื่องความปลอดภัยของระบบเข้ารหัสเป็นต้นเหตุของการร่วง และมีสถานะที่ใช้เลเวอเรจถูกบังคับปิดมากกว่า 4,000 ล้านดอลลาร์ ในวันเสาร์ OpenAI และ Anthropic ระบุว่าจุดอ่อนที่พบในการเข้ารหัสบางส่วนของอินเทอร์เน็ตไม่ใช่ภัยคุกคามเร่งด่วน บิตคอยน์จึงดีดขึ้น อย่างไรก็ดี กองทุน ETF บิตคอยน์ในสหรัฐมีเงินไหลออกราว 1,800 ล้านดอลลาร์เมื่อสัปดาห์ที่แล้ว นักลงทุนรายใหญ่จึงยังระมัดระวัง
+W	priced in	สะท้อนในราคาแล้ว	When markets already expect an event, prices have adjusted before it happens.	Markets have fully priced in a quarter-point hike to a range of 4.00% to 4.25%, with inflation still near 3.8% on the Fed's preferred gauge.
+W	quarter-point hike	การขึ้นดอกเบี้ย 0.25%	A rate increase of 0.25 percentage points, the usual step size for central banks.	Markets have fully priced in a quarter-point hike to a range of 4.00% to 4.25%, with inflation still near 3.8% on the Fed's preferred gauge.
+W	limit down	ลดลงเต็มเพดาน (ฟลอร์)	A stock falls by the maximum daily amount the exchange allows.	In Taipei, the Taiex fell 5.07%, and Delta Electronics closed limit down.
+W	net sellers	ขายสุทธิ	A group sold more than it bought over a period.	Foreign investors were net sellers of about 6.6 billion baht in Thai bonds that day, and the SET fell 0.67% to 1,467.22.
+W	no-confidence debate	การอภิปรายไม่ไว้วางใจ	A parliamentary debate that can end in a vote to remove ministers.	A five-day no-confidence debate against 18 ministers runs until Friday.
+W	port stocks	สต็อกที่ท่าเรือ	Inventory of a commodity sitting at ports, a key gauge of supply.	Rising shipments and higher port stocks in China add supply pressure.
+W	liquidated	ถูกบังคับปิดสถานะ	A leveraged position is closed by force when collateral no longer covers losses.	Worries about the safety of encryption drove the fall, and more than $4 billion of leveraged positions were liquidated.
+W	outflows	เงินไหลออก	Money withdrawn from a fund by investors.	Still, US spot bitcoin ETFs saw outflows of about $1.8 billion last week, so big investors remain cautious.
+Q	If the Fed signals more hikes in 2027, how far could the baht weaken from 34?
+Q	How exposed is the SET to a longer AI hardware selloff through Delta and other electronics names?
